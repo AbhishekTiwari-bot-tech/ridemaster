@@ -4,7 +4,7 @@
 
   <h2 align="center">Ridex - Car rent website</h2>
 
-  Ridex is fully responsive car rental website, <br />Responsive for all devices, built using HTML, CSS, and JavaScript.
+  Ridex is fully responsive car rental website, <br />Responsive for all devices, built using HTML, CSS, javascript,node.js,express.js.
 
   <a href="http://127.0.0.1:5500/ridex/index.html"><strong>➥ Live Demo</strong></a>
 
